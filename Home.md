@@ -1,4 +1,12 @@
 Welcome to the Neural-ParsCit wiki!
 
-Uses Python, Gensim and Entity Extraction. Worth trying with new NERs.
+## Description
+
+Uses Python, Gensim and Entity Extraction. 
+
+## Todo
+Worth trying with:
+
+- Spacy
+- Hugging Face Transformers
 
